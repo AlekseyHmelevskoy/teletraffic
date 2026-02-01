@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+src/teletraffic/__init__.py
+src/teletraffic/main.py
+src/teletraffic.egg-info/PKG-INFO
+src/teletraffic.egg-info/SOURCES.txt
+src/teletraffic.egg-info/dependency_links.txt
+src/teletraffic.egg-info/top_level.txt
+src/teletraffic/_native/libTeletrafficAll.dll
+src/teletraffic/_native/libTeletrafficAll.so

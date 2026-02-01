@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "teletraffic"
+version = "1.0.0"
+authors = [
+ { name="Aleksey Hmelevskoy", email="aleksey.hmelevskoi@gmail.com" },
+]
+description = "Main teletraffic functions"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.package-data]
+teletraffic = ["_native/*.dll", "_native/*.so"]
+
+[project.urls]
+Homepage = "https://github.com/AlekseyHmelevskoy/teletraffic.git"
